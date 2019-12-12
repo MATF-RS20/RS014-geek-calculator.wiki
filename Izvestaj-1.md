@@ -7,5 +7,10 @@ Plan:
 - Implementirati graficki interfejs (za rad sa matricama)
 - Napraviti klasu Matrix 
 - Omoguciti rad sa matricama
+- Izmena prilikom unosa funkcije za izracunavanje integrala
+- Omoguciti rad sa funkcijama sa dve promenljive
 
+![Calculate Value](https://github.com/MATF-RS20/RS014-geek-calculator/blob/master/Screenshots/FirstWeekCalculateValueFunc.png)
+
+![Calculating integral](https://github.com/MATF-RS20/RS014-geek-calculator/blob/master/Screenshots/FirstWeekIntegral.png)
  
