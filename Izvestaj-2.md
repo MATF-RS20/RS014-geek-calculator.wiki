@@ -9,6 +9,7 @@ Plan:
 * Iscrtavanje funkcije jedne promenljive.
 * Implementirati unosenje i izracunavanje izraza sa matricama. 
 * Poboljsati vizualni prikaz matrice.
+* Implementirati dodatne funkcionalnosti rada sa matricama.
 
 ![](https://github.com/MATF-RS20/RS014-geek-calculator/blob/master/Screenshots/SecondWeekIntegralOneVariable.png)
 
