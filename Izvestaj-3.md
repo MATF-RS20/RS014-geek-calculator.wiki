@@ -4,9 +4,9 @@ Treca nedelja:
 * Poboljsan vizuelni izgled obicnog kalkulatora
 * Implementirana LU dekompozicija matrice.
 * Izracunavanje ranga matrice.
+* Iscrtavanje funkcije dve promenljive.
 
 Plan:
-* Iscrtavanje funkcije dve promenljive.
 * Poboljsavanje vizuelnog izgleda.
 * Dodavanje dodatnih funkcionalnosti iscrtavanju funkcije jedne promenljive.
 * Izracunavanje povrsine, obima i zapremine osnovnih geometrijskih tela.
@@ -24,3 +24,5 @@ Plan:
 ![](https://github.com/MATF-RS20/RS014-geek-calculator/blob/master/Screenshots/ThirdWeekSecondDerivative.png)
 
 ![](https://github.com/MATF-RS20/RS014-geek-calculator/blob/master/Screenshots/ThirdWeekPlottingFunctionOneVariable.png)
+
+![3D Plotting](https://github.com/MATF-RS20/RS014-geek-calculator/blob/master/Screenshots/3dPlottingV1.png)
