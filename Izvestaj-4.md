@@ -11,6 +11,8 @@ Plan:
 
 ![GeometryPage](https://github.com/MATF-RS20/RS014-geek-calculator/blob/master/Screenshots/geometryPage2.png)
 
+![MatrixPage](https://github.com/MATF-RS20/RS014-geek-calculator/blob/master/Screenshots/matrixPageRearanged.png)
+
 ![Plotting One Variable](https://github.com/MATF-RS20/RS014-geek-calculator/blob/master/Screenshots/multiplyPlottingOneVariable.png)
 
 ![Plotting Two Variables](https://github.com/MATF-RS20/RS014-geek-calculator/blob/master/Screenshots/multiplyPlottingTwoVariables.png)
