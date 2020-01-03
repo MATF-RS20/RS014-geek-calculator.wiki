@@ -8,7 +8,6 @@ Cetvrta nedelja:
 Plan:
 * Poboljsati interfejs
 
-![GeometryPage](https://github.com/MATF-RS20/RS014-geek-calculator/blob/master/Screenshots/geometryPage1.png)
 
 ![GeometryPage](https://github.com/MATF-RS20/RS014-geek-calculator/blob/master/Screenshots/geometryPage2.png)
 
