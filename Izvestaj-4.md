@@ -4,6 +4,9 @@ Cetvrta nedelja:
 * Dodata opcija biranja da li zelimo iscrtavanje funkcije na funckiju ili ne
 * Podeseno dodeljivanje nasumicne boje svakoj novoj iscrtanoj funkciji na grafu
 * Dodato biranje ranga za x, y i z ose na 3d grafu
+* Popravljen bag za racunanje vrednosti unete funkcije
+* Omoguceno da lexer cita iz stringa, a ne iz fajla
+* Eliminisana vecina upozorenja
 
 Plan:
 * Poboljsati interfejs
